@@ -1,7 +1,7 @@
 {
-  "versionName": "1.1",
-  "versionCode": 2,
+  "versionName": "1.2",
+  "versionCode": 3,
   "forceUpdate": false,
-  "changelog": "ElitePlex v1.1\n\u2022 Fixed MovieBox content loading with updated official API hosts and app identity\n\u2022 More reliable local proxy startup with automatic port fallback\n\u2022 Improved stream playback headers\n\u2022 Pure AMOLED black & white theme preserved",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v1.1/ElitePlex.apk"
+  "changelog": "ElitePlex v1.2\n\u2022 Replaced the remaining AnyFilm splash logo and name with ElitePlex\n\u2022 Fixed Telegram join dialog branding\n\u2022 Fixed invisible text on selected category tabs\n\u2022 Fixed invisible text on selected season buttons\n\u2022 Keeps the v1.1 MovieBox API and local proxy fixes",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v1.2/ElitePlex.apk"
 }
