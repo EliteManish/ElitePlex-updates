@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0",
-  "versionCode": 1,
+  "versionName": "1.1",
+  "versionCode": 2,
   "forceUpdate": false,
-  "changelog": "Initial ElitePlex release\n\u2022 Pure AMOLED black & white theme\n\u2022 All streaming providers unlocked\n\u2022 In-app updater configured",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v1.0/ElitePlex.apk"
+  "changelog": "ElitePlex v1.1\n\u2022 Fixed MovieBox content loading with updated official API hosts and app identity\n\u2022 More reliable local proxy startup with automatic port fallback\n\u2022 Improved stream playback headers\n\u2022 Pure AMOLED black & white theme preserved",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v1.1/ElitePlex.apk"
 }
