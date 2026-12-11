@@ -1,7 +1,7 @@
 {
-  "versionName": "6.1.11",
-  "versionCode": 621,
+  "versionName": "6.1.12",
+  "versionCode": 622,
   "forceUpdate": false,
-  "changelog": "ElitePlex v6.1.11\n• Added admin-controlled maintenance mode: a full-screen lock screen blocks all app usage\n• Fixed push notification URLs so links open instead of only opening the app\n• Fixed Firebase Analytics data collection and splash screen view logging\n• Keeps all v6.1.10 features and fixes",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.11/ElitePlex.apk"
+  "changelog": "ElitePlex v6.1.12\n• Next episode auto-play with a 15-second countdown and Cancel button\n• Voice search on TV remotes plus recent searches\n• Share links now show rich preview cards with title and poster\n• Scheduled maintenance windows from the admin panel\n• Keeps all v6.1.11 features and fixes",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.12/ElitePlex.apk"
 }
