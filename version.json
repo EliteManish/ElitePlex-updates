@@ -1,7 +1,7 @@
 {
-  "versionName": "6.1.10",
-  "versionCode": 620,
+  "versionName": "6.1.11",
+  "versionCode": 621,
   "forceUpdate": false,
-  "changelog": "ElitePlex v6.1.10\n• TV sidebar now collapses and expands with D-pad left/right or the chevron button\n• TV sidebar hides completely while playing any movie, series or Live TV\n• Fixed D-pad focus on Watch Now, Watchlist, Download and Share buttons\n• Fixed TV detail page scrolling and kept the back button pinned in place\n• Better install support across Android TV, Google TV and Fire TV devices\n• New ElitePlex logo with normal app-icon size and direct splash on launch\n• Downloads now support pause, resume and cancel with HTTP 429 retry handling\n• Firebase live counters, push notifications, admin notices and analytics\n• Fixed stale 6.1.7 update prompt",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.10/ElitePlex.apk"
+  "changelog": "ElitePlex v6.1.11\n• Added admin-controlled maintenance mode: a full-screen lock screen blocks all app usage\n• Fixed push notification URLs so links open instead of only opening the app\n• Fixed Firebase Analytics data collection and splash screen view logging\n• Keeps all v6.1.10 features and fixes",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.11/ElitePlex.apk"
 }
