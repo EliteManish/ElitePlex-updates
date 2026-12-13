@@ -1,0 +1,60 @@
+name: Notify push subscribers
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - version.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the version file
+        uses: actions/checkout@v4
+
+      - name: Build notification from version.json
+        run: |
+          node - <<'NODE'
+          const fs = require('fs');
+          const v = JSON.parse(fs.readFileSync('version.json', 'utf8'));
+          const lines = String(v.changelog || '')
+            .split(/\r?\n/)
+            .map(line => line.trim())
+            .filter(Boolean);
+          let title = lines.shift() || '';
+          if (!/^ElitePlex\b/i.test(title)) {
+            if (title) lines.unshift(title);
+            title = 'ElitePlex v' + v.versionName;
+          }
+          const bullets = lines
+            .map(line => line.replace(/^[•·▪◦*\-–—]\s*/, ''))
+            .filter(Boolean)
+            .slice(0, 3);
+          const payload = {
+            title,
+            body: bullets.length ? bullets.join(' • ') : 'A new ElitePlex update is available.',
+            url: 'https://eliteplex.pages.dev/#timeline',
+            tag: 'eliteplex-v' + v.versionName
+          };
+          fs.writeFileSync('push-payload.json', JSON.stringify(payload));
+          console.log('Sending:', payload.title);
+          NODE
+
+      - name: Broadcast web push
+        env:
+          PUSH_URL: ${{ secrets.PUSH_BROADCAST_URL }}
+          PUSH_SECRET: ${{ secrets.PUSH_BROADCAST_SECRET }}
+        run: |
+          if [ -z "$PUSH_URL" ] || [ -z "$PUSH_SECRET" ]; then
+            echo "PUSH_BROADCAST_URL or PUSH_BROADCAST_SECRET is missing."
+            exit 1
+          fi
+          curl --fail-with-body -sS -X POST "$PUSH_URL" \
+            -H "authorization: Bearer $PUSH_SECRET" \
+            -H "content-type: application/json" \
+            --data @push-payload.json
