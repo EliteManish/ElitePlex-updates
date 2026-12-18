@@ -1,7 +1,7 @@
 {
-  "versionName": "6.1.14",
-  "versionCode": 624,
+  "versionName": "6.1.15",
+  "versionCode": 625,
   "forceUpdate": false,
-  "changelog": "ElitePlex v6.1.14\n• TV sidebar now auto-expands on focus and auto-collapses when focus leaves\n• Always-visible focus ring, lift and highlight so you can see where the D-pad is\n• Tap / air-mouse selects: a tap focuses the item first, then runs the action\n• Smooth sidebar animation with no layout jumps; active item stays highlighted when collapsed\n• Keeps all v6.1.13 TV fixes and v6.1.12 features",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.14/ElitePlex.apk"
+  "changelog": "ElitePlex v6.1.15\n• Added PremiumPlugX India playlist (1,200+ channels with ClearKey DRM and fresh tokens)\n• Added JioTV worker playlist with auto token refresh on playback\n• Better channel resolution: 302 redirects, MPD/DASH detection and signed-segment tokens\n• Duplicate channels merged so every category stays clean\n• Keeps all v6.1.14 TV focus and sidebar improvements",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.15/ElitePlex.apk"
 }
