@@ -1,7 +1,7 @@
 {
-  "versionName": "6.1.15",
-  "versionCode": 625,
+  "versionName": "6.1.17",
+  "versionCode": 627,
   "forceUpdate": false,
-  "changelog": "ElitePlex v6.1.15\n• Added PremiumPlugX India playlist (1,200+ channels with ClearKey DRM and fresh tokens)\n• Added JioTV worker playlist with auto token refresh on playback\n• Better channel resolution: 302 redirects, MPD/DASH detection and signed-segment tokens\n• Duplicate channels merged so every category stays clean\n• Keeps all v6.1.14 TV focus and sidebar improvements",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.15/ElitePlex.apk"
+  "changelog": "ElitePlex v6.1.17\n• Expanded India Geo-Locked Live TV with all AnyFilm sources: JioTV worker playlists, Manish fallback, FanCode, Sony LIV, SunXT, Cricket Live, DishTV, Waves and LG TV\n• Added M3U pipe-header support (User-Agent, Cookie, Referer) for better stream compatibility\n• Kept ElitePlex fresh-token PremiumPlugX + JioTV worker playlists first, then merged AnyFilm sections with duplicate channel cleanup\n• Includes everything from v6.1.16: music hub (Gaana, JioSaavn, KaraMoe, YtMusic), download pause/resume/quality picker, PikaShow, daily Telegram reminder, admin notices, maintenance mode, stats and analytics\n• Pure AMOLED black & white UI; all v6.1.15 TV focus/sidebar improvements preserved",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.17/ElitePlex.apk"
 }
