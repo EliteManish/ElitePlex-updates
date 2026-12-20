@@ -1,7 +1,7 @@
 {
-  "versionName": "6.1.17",
-  "versionCode": 627,
-  "forceUpdate": false,
-  "changelog": "ElitePlex v6.1.17\n• Expanded India Geo-Locked Live TV with all AnyFilm sources: JioTV worker playlists, Manish fallback, FanCode, Sony LIV, SunXT, Cricket Live, DishTV, Waves and LG TV\n• Added M3U pipe-header support (User-Agent, Cookie, Referer) for better stream compatibility\n• Kept ElitePlex fresh-token PremiumPlugX + JioTV worker playlists first, then merged AnyFilm sections with duplicate channel cleanup\n• Includes everything from v6.1.16: music hub (Gaana, JioSaavn, KaraMoe, YtMusic), download pause/resume/quality picker, PikaShow, daily Telegram reminder, admin notices, maintenance mode, stats and analytics\n• Pure AMOLED black & white UI; all v6.1.15 TV focus/sidebar improvements preserved",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.17/ElitePlex.apk"
+  "versionName": "6.1.22",
+  "versionCode": 632,
+  "forceUpdate": true,
+  "changelog": "ElitePlex v6.1.22\n• Get Access Key now opens eliteplex.pages.dev/key directly\n• Added TV QR pairing — scan the TV QR with your phone to generate or send a 24-hour key and unlock the TV automatically\n• Added Access Key remaining time in Settings\n• Direct access keys are now generated only from the ElitePlex Admin panel\n• Old app versions must update to continue using ElitePlex\n• Preserved all existing providers, MX Player, live TV, downloads, notifications and AMOLED TV/phone UI",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.22/ElitePlex.apk"
 }
