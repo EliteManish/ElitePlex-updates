@@ -1,7 +1,7 @@
 {
-  "versionName": "6.1.22",
-  "versionCode": 632,
+  "versionName": "6.1.23",
+  "versionCode": 633,
   "forceUpdate": true,
-  "changelog": "ElitePlex v6.1.22\n• Get Access Key now opens eliteplex.pages.dev/key directly\n• Added TV QR pairing — scan the TV QR with your phone to generate or send a 24-hour key and unlock the TV automatically\n• Added Access Key remaining time in Settings\n• Direct access keys are now generated only from the ElitePlex Admin panel\n• Old app versions must update to continue using ElitePlex\n• Preserved all existing providers, MX Player, live TV, downloads, notifications and AMOLED TV/phone UI",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.22/ElitePlex.apk"
+  "changelog": "ElitePlex v6.1.23\n• TV sidebar, Home rows and Detail page now have smoother D-pad focus with visible focus ring and focus restore on Back\n• Player controls are fully remote-accessible: play/pause, seek, quality, subtitles, episodes and Back; any remote key wakes hidden controls\n• Performance improvements: less recomposition, smaller cached images and smoother TV scrolling\n• Mobile Settings now has Activate TV: scan the TV QR to generate a new key or send an existing key\n• Preserved all existing providers, AMOLED theme, downloads, Live TV and phone touch experience",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.23/ElitePlex.apk"
 }
