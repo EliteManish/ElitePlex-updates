@@ -1,7 +1,7 @@
 {
-  "versionName": "6.1.23",
-  "versionCode": 633,
+  "versionName": "6.1.24",
+  "versionCode": 634,
   "forceUpdate": true,
-  "changelog": "ElitePlex v6.1.23\n• TV sidebar, Home rows and Detail page now have smoother D-pad focus with visible focus ring and focus restore on Back\n• Player controls are fully remote-accessible: play/pause, seek, quality, subtitles, episodes and Back; any remote key wakes hidden controls\n• Performance improvements: less recomposition, smaller cached images and smoother TV scrolling\n• Mobile Settings now has Activate TV: scan the TV QR to generate a new key or send an existing key\n• Preserved all existing providers, AMOLED theme, downloads, Live TV and phone touch experience",
-  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.23/ElitePlex.apk"
+  "changelog": "ElitePlex v6.1.24\n• Fixed quality options showing only 480p: Castle now resolves real full 1080p/720p/480p streams (signed preview fallback fixed) and MovieBox probes sibling resolutions when only one is returned\n• Redesigned bottom navigation as a floating frosted-glass capsule (Home/Live TV/Downloads/Settings) with separate circular Search button and no black bar behind it\n• Added subtitle sync controls (+/- 0.5s, reset) in player subtitle sheet (online + offline)\n• Added season/all-seasons download actions in download sheet\n• Live TV: SonyLiv multi-mirror fallback, extra India channels, and quality selection support\n• Smarter notification scheduling with cooldown/throttling to reduce repeated alerts\n• MovieBox location/region selection restored in Settings",
+  "downloadUrl": "https://github.com/EliteManish/ElitePlex-updates/releases/download/v6.1.24/ElitePlex.apk"
 }
